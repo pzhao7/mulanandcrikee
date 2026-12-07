@@ -25,6 +25,12 @@ const Header = () => {
           >
             Plants
           </Link>
+          <Link
+            to="/los-cabos"
+            className="light-gray link dim f6 f5-l mr3 mr4-l"
+          >
+            Los Cabos
+          </Link>
           {navLinks.map((n, i) => (
             <a
               key={i}
